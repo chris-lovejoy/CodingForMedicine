@@ -1,0 +1,14 @@
+jupyter
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+statsmodels
+imbalanced-learn
+sqlalchemy
+Levenshtein
+openai
+tensorflow
+Pillow
