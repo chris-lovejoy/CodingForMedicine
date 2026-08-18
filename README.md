@@ -46,14 +46,9 @@ source <name_of_new_environment>/bin/activate
 ```
 
 ### Install Dependencies
-If you are running the notebooks using Google Colab, the dependencies will be installed automatically when you run the notebook. If you are running the notebooks locally, you can install any package as follows:
+If you are running the notebooks using Google Colab, the dependencies will be installed automatically when you run the notebook. If you are running the notebooks locally, install the pinned package versions with:
 ```bash
-pip install <package_name>
-```
-
-For instance,
-```bash
-pip install openai, pandas
+pip install -r requirements.txt
 ```
 
 
